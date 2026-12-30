@@ -1,0 +1,45 @@
+
+# Rule-Based Expert System
+
+## Project Description
+This project is a simple Rule-Based Expert System developed using Python. It uses predefined IF-THEN rules to process user-provided facts and generate conclusions through forward chaining.
+
+## Features
+- Accepts user facts as input.
+- Uses an IF-THEN rule engine.
+- Implements forward chaining.
+- Supports multi-step inference.
+- Logs inference steps to explain the reasoning process.
+- Displays final conclusions.
+
+## Technologies Used
+- Python 3
+- Visual Studio Code
+- GitHub
+
+## How to Run
+
+1. Install Python 3.
+2. Download or clone this repository.
+3. Open the project folder in VS Code.
+4. Open the terminal.
+5. Run:
+
+```bash
+python expert_system.py
+```
+
+6. Enter your facts when prompted.
+
+## Example Input
+
+fever, cough, headache
+
+## Purpose
+Developed as Project 2 during my AI internship at Syntecxhub.
+
+## Disclaimer
+The symptom checker is an educational demonstration and is not intended for medical diagnosis.
+
+## Author
+ALARI DAVID OSAGIE
